@@ -1,0 +1,751 @@
+{
+  "characters": [
+    {
+      "id": "Default_NPC",
+      "label": "Default NPC",
+      "file": "SK_Default_NPC.fbx"
+    },
+    {
+      "id": "Grillmaster_NPC",
+      "label": "Grillmaster NPC",
+      "file": "SK_Grillmaster_NPC.fbx"
+    },
+    {
+      "id": "Kiosk_NPC",
+      "label": "Kiosk NPC",
+      "file": "SK_Kiosk_NPC.fbx"
+    },
+    {
+      "id": "Lighthouse_NPC",
+      "label": "Lighthouse NPC",
+      "file": "SK_Lighthouse_NPC.fbx"
+    },
+    {
+      "id": "Military_NPC",
+      "label": "Military NPC",
+      "file": "SK_Military_NPC.fbx"
+    },
+    {
+      "id": "Military_NPC_2",
+      "label": "Military NPC 2",
+      "file": "SK_Military_NPC_2.fbx"
+    },
+    {
+      "id": "PlayerHolder",
+      "label": "PlayerHolder",
+      "file": "SK_PlayerHolder.fbx"
+    },
+    {
+      "id": "Pufferfish_NPC",
+      "label": "Pufferfish NPC",
+      "file": "SK_Pufferfish_NPC.fbx"
+    },
+    {
+      "id": "Roulette_NPC",
+      "label": "Roulette NPC",
+      "file": "SK_Roulette_NPC.fbx"
+    },
+    {
+      "id": "Seagull_NPC",
+      "label": "Seagull NPC",
+      "file": "SK_Seagull_NPC.fbx"
+    },
+    {
+      "id": "Slots_NPC",
+      "label": "Slots NPC",
+      "file": "SK_Slots_NPC.fbx"
+    },
+    {
+      "id": "StoreClerc_NPC",
+      "label": "StoreClerc NPC",
+      "file": "SK_StoreClerc_NPC.fbx"
+    },
+    {
+      "id": "Swamp_Daughter_NPC",
+      "label": "Swamp Daughter NPC",
+      "file": "SK_Swamp_Daughter_NPC.fbx"
+    },
+    {
+      "id": "Swamp_NPC",
+      "label": "Swamp NPC",
+      "file": "SK_Swamp_NPC.fbx"
+    },
+    {
+      "id": "Wandering_NPC",
+      "label": "Wandering NPC",
+      "file": "SK_Wandering_NPC.fbx"
+    },
+    {
+      "id": "WeaponSeller_NPC",
+      "label": "WeaponSeller NPC",
+      "file": "SK_WeaponSeller_NPC.fbx"
+    },
+    {
+      "id": "Whale_NPC",
+      "label": "Whale NPC",
+      "file": "SK_Whale_NPC.fbx"
+    }
+  ],
+  "animations": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Hold",
+    "WalkHold",
+    "RunHold"
+  ],
+  "weapons": [
+    {
+      "id": "AR",
+      "file": "SM_AR.glb",
+      "blender_bounds": [
+        [
+          -0.4637966752052307,
+          -0.03136178106069565,
+          -0.15738096833229065
+        ],
+        [
+          0.41085582971572876,
+          0.04233619570732117,
+          0.09516836702823639
+        ]
+      ]
+    },
+    {
+      "id": "Pistol",
+      "file": "SM_Pistol.glb",
+      "blender_bounds": [
+        [
+          -0.07678598910570145,
+          -0.017688829451799393,
+          -0.11182157695293427
+        ],
+        [
+          0.1413063257932663,
+          0.01749887689948082,
+          0.04345385357737541
+        ]
+      ]
+    },
+    {
+      "id": "SMG",
+      "file": "SM_SMG.glb",
+      "blender_bounds": [
+        [
+          -0.15457092225551605,
+          -0.025465475395321846,
+          -0.1732756793498993
+        ],
+        [
+          0.16026197373867035,
+          0.026388145983219147,
+          0.06796865165233612
+        ]
+      ]
+    },
+    {
+      "id": "Shotgun",
+      "file": "SM_Shotgun.glb",
+      "blender_bounds": [
+        [
+          -0.1746053844690323,
+          -0.036435566842556,
+          -0.0981663316488266
+        ],
+        [
+          0.2818065285682678,
+          0.0364355593919754,
+          0.013782861642539501
+        ]
+      ]
+    },
+    {
+      "id": "Sniper",
+      "file": "SM_Sniper.glb",
+      "blender_bounds": [
+        [
+          -0.44712570309638977,
+          -0.04124682769179344,
+          -0.13282689452171326
+        ],
+        [
+          0.7036142945289612,
+          0.06141645461320877,
+          0.07519944757223129
+        ]
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "id": "ATT_AssaultRifleCompensator",
+      "file": "ATT_AssaultRifleCompensator.glb",
+      "properties": {
+        "source_weapon": "Assault Rifle",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          22.4,
+          19.4,
+          42.0
+        ],
+        "mount_offset_m": [
+          -0.0,
+          0.0257,
+          0.3216
+        ],
+        "vertices": 503
+      }
+    },
+    {
+      "id": "ATT_AssaultRifleLaser",
+      "file": "ATT_AssaultRifleLaser.glb",
+      "properties": {
+        "source_weapon": "Assault Rifle",
+        "slot": "LaserSight",
+        "size_mm": [
+          24.4,
+          23.5,
+          56.5
+        ],
+        "mount_offset_m": [
+          0.0,
+          -0.0095,
+          0.1588
+        ],
+        "vertices": 718
+      }
+    },
+    {
+      "id": "ATT_AssaultRifleRedRot",
+      "file": "ATT_AssaultRifleRedRot.glb",
+      "properties": {
+        "source_weapon": "Assault Rifle",
+        "slot": "Sights",
+        "size_mm": [
+          31.2,
+          40.6,
+          43.0
+        ],
+        "mount_offset_m": [
+          0.0,
+          0.0699,
+          -0.14
+        ],
+        "vertices": 667
+      }
+    },
+    {
+      "id": "ATT_AssaultRifleScope",
+      "file": "ATT_AssaultRifleScope.glb",
+      "properties": {
+        "source_weapon": "Assault Rifle",
+        "slot": "Sights",
+        "size_mm": [
+          50.9,
+          63.9,
+          345.6
+        ],
+        "mount_offset_m": [
+          0.0025,
+          0.083,
+          -0.0444
+        ],
+        "vertices": 1944
+      }
+    },
+    {
+      "id": "ATT_AssaultRifleSuppressor",
+      "file": "ATT_AssaultRifleSuppressor.glb",
+      "properties": {
+        "source_weapon": "Assault Rifle",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          50.5,
+          50.5,
+          291.4
+        ],
+        "mount_offset_m": [
+          -0.0,
+          0.0258,
+          0.422
+        ],
+        "vertices": 1091
+      }
+    },
+    {
+      "id": "ATT_BowCompensator",
+      "file": "ATT_BowCompensator.glb",
+      "properties": {
+        "source_weapon": "Bow",
+        "slot": "Compensator",
+        "size_mm": [
+          79.2,
+          40.8,
+          41.8
+        ],
+        "mount_offset_m": [
+          0.4397,
+          0.0,
+          -0.0344
+        ],
+        "vertices": 489
+      }
+    },
+    {
+      "id": "ATT_BowLaser",
+      "file": "ATT_BowLaser.glb",
+      "properties": {
+        "source_weapon": "Bow",
+        "slot": "LaserSight",
+        "size_mm": [
+          126.3,
+          32.6,
+          54.1
+        ],
+        "mount_offset_m": [
+          0.0408,
+          0.0084,
+          0.0384
+        ],
+        "vertices": 1195
+      }
+    },
+    {
+      "id": "ATT_BowRedDot",
+      "file": "ATT_BowRedDot.glb",
+      "properties": {
+        "source_weapon": "Bow",
+        "slot": "RedDotSight",
+        "size_mm": [
+          243.2,
+          77.9,
+          52.2
+        ],
+        "mount_offset_m": [
+          -0.1039,
+          0.0085,
+          0.0901
+        ],
+        "vertices": 1015
+      }
+    },
+    {
+      "id": "ATT_BowScope",
+      "file": "ATT_BowScope.glb",
+      "properties": {
+        "source_weapon": "Bow",
+        "slot": "SniperScope",
+        "size_mm": [
+          347.9,
+          112.0,
+          70.7
+        ],
+        "mount_offset_m": [
+          -0.1062,
+          -0.0248,
+          0.0909
+        ],
+        "vertices": 2265
+      }
+    },
+    {
+      "id": "ATT_BowSuppressor",
+      "file": "ATT_BowSuppressor.glb",
+      "properties": {
+        "source_weapon": "Bow",
+        "slot": "Suppressor",
+        "size_mm": [
+          219.9,
+          38.0,
+          50.4
+        ],
+        "mount_offset_m": [
+          0.3612,
+          -0.0,
+          -0.0283
+        ],
+        "vertices": 216
+      }
+    },
+    {
+      "id": "ATT_PistolCompensator",
+      "file": "ATT_PistolCompensator.glb",
+      "properties": {
+        "source_weapon": "Pistol",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          29.6,
+          47.2,
+          66.9
+        ],
+        "mount_offset_m": [
+          0.0,
+          0.0155,
+          0.1693
+        ],
+        "vertices": 850
+      }
+    },
+    {
+      "id": "ATT_PistolLaser",
+      "file": "ATT_PistolLaser.glb",
+      "properties": {
+        "source_weapon": "Pistol",
+        "slot": "LaserSight",
+        "size_mm": [
+          28.5,
+          28.6,
+          83.2
+        ],
+        "mount_offset_m": [
+          0.0,
+          -0.0133,
+          0.09
+        ],
+        "vertices": 794
+      }
+    },
+    {
+      "id": "ATT_PistolRedDot",
+      "file": "ATT_PistolRedDot.glb",
+      "properties": {
+        "source_weapon": "Pistol",
+        "slot": "Sights",
+        "size_mm": [
+          23.4,
+          23.9,
+          39.7
+        ],
+        "mount_offset_m": [
+          0.0,
+          0.0509,
+          -0.0378
+        ],
+        "vertices": 620
+      }
+    },
+    {
+      "id": "ATT_PistolScope",
+      "file": "ATT_PistolScope.glb",
+      "properties": {
+        "source_weapon": "Pistol",
+        "slot": "Sights",
+        "size_mm": [
+          39.6,
+          49.7,
+          268.8
+        ],
+        "mount_offset_m": [
+          0.0019,
+          0.0638,
+          0.0355
+        ],
+        "vertices": 1937
+      }
+    },
+    {
+      "id": "ATT_PistolSupressor",
+      "file": "ATT_PistolSupressor.glb",
+      "properties": {
+        "source_weapon": "Pistol",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          32.7,
+          47.7,
+          223.1
+        ],
+        "mount_offset_m": [
+          -0.0,
+          0.0157,
+          0.2528
+        ],
+        "vertices": 526
+      }
+    },
+    {
+      "id": "ATT_ShotgunCompensator",
+      "file": "ATT_ShotgunCompensator.glb",
+      "properties": {
+        "source_weapon": "Shotgun",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          66.5,
+          71.5,
+          30.7
+        ],
+        "mount_offset_m": [
+          0.3147,
+          0.0,
+          -0.0071
+        ],
+        "vertices": 988
+      }
+    },
+    {
+      "id": "ATT_ShotgunLaser",
+      "file": "ATT_ShotgunLaser.glb",
+      "properties": {
+        "source_weapon": "Shotgun",
+        "slot": "LaserSight",
+        "size_mm": [
+          56.5,
+          22.4,
+          24.3
+        ],
+        "mount_offset_m": [
+          0.2589,
+          0.0,
+          -0.05
+        ],
+        "vertices": 918
+      }
+    },
+    {
+      "id": "ATT_ShotgunRedDot",
+      "file": "ATT_ShotgunRedDot.glb",
+      "properties": {
+        "source_weapon": "Shotgun",
+        "slot": "Sights",
+        "size_mm": [
+          28.0,
+          31.2,
+          35.5
+        ],
+        "mount_offset_m": [
+          -0.003,
+          -0.0,
+          0.0189
+        ],
+        "vertices": 726
+      }
+    },
+    {
+      "id": "ATT_ShotgunScope",
+      "file": "ATT_ShotgunScope.glb",
+      "properties": {
+        "source_weapon": "Shotgun",
+        "slot": "SniperScope",
+        "size_mm": [
+          345.6,
+          50.9,
+          72.9
+        ],
+        "mount_offset_m": [
+          0.234,
+          0.0025,
+          0.0372
+        ],
+        "vertices": 1987
+      }
+    },
+    {
+      "id": "ATT_ShotgunSuppressor",
+      "file": "ATT_ShotgunSuppressor.glb",
+      "properties": {
+        "source_weapon": "Shotgun",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          194.9,
+          71.8,
+          35.4
+        ],
+        "mount_offset_m": [
+          0.3693,
+          0.0001,
+          -0.0071
+        ],
+        "vertices": 2034
+      }
+    },
+    {
+      "id": "ATT_SMGCompensator",
+      "file": "ATT_SMGCompensator.glb",
+      "properties": {
+        "source_weapon": "Smg",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          38.2,
+          20.4,
+          17.7
+        ],
+        "mount_offset_m": [
+          0.177,
+          0.0,
+          0.0182
+        ],
+        "vertices": 531
+      }
+    },
+    {
+      "id": "ATT_SMGLaser",
+      "file": "ATT_SMGLaser.glb",
+      "properties": {
+        "source_weapon": "Smg",
+        "slot": "LaserSight",
+        "size_mm": [
+          56.5,
+          24.4,
+          23.5
+        ],
+        "mount_offset_m": [
+          0.0789,
+          0.0,
+          -0.025
+        ],
+        "vertices": 741
+      }
+    },
+    {
+      "id": "ATT_SMGRedDot",
+      "file": "ATT_SMGRedDot.glb",
+      "properties": {
+        "source_weapon": "Smg",
+        "slot": "Sights",
+        "size_mm": [
+          43.0,
+          31.2,
+          43.0
+        ],
+        "mount_offset_m": [
+          -0.0846,
+          -0.0,
+          0.0671
+        ],
+        "vertices": 712
+      }
+    },
+    {
+      "id": "ATT_SMGScope",
+      "file": "ATT_SMGScope.glb",
+      "properties": {
+        "source_weapon": "Smg",
+        "slot": "Sights",
+        "size_mm": [
+          345.6,
+          50.9,
+          63.9
+        ],
+        "mount_offset_m": [
+          0.011,
+          0.0025,
+          0.0774
+        ],
+        "vertices": 1975
+      }
+    },
+    {
+      "id": "ATT_SMGSuppressor",
+      "file": "ATT_SMGSuppressor.glb",
+      "properties": {
+        "source_weapon": "Smg",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          354.9,
+          71.2,
+          71.2
+        ],
+        "mount_offset_m": [
+          0.2925,
+          0.0,
+          0.0183
+        ],
+        "vertices": 1050
+      }
+    },
+    {
+      "id": "ATT_SniperLaser",
+      "file": "ATT_SniperLaser.glb",
+      "properties": {
+        "source_weapon": "Sniper Rifle",
+        "slot": "LaserSight",
+        "size_mm": [
+          24.4,
+          24.5,
+          56.5
+        ],
+        "mount_offset_m": [
+          0.0,
+          -0.0177,
+          0.3752
+        ],
+        "vertices": 716
+      }
+    },
+    {
+      "id": "ATT_SniperRedDot",
+      "file": "ATT_SniperRedDot.glb",
+      "properties": {
+        "source_weapon": "Sniper Rifle",
+        "slot": "Sights",
+        "size_mm": [
+          31.2,
+          36.6,
+          43.0
+        ],
+        "mount_offset_m": [
+          -0.0,
+          0.0559,
+          -0.102
+        ],
+        "vertices": 669
+      }
+    },
+    {
+      "id": "ATT_SniperrifleCompensator",
+      "file": "ATT_SniperrifleCompensator.glb",
+      "properties": {
+        "source_weapon": "Sniper Rifle",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          34.0,
+          34.0,
+          62.6
+        ],
+        "mount_offset_m": [
+          0.0,
+          0.013,
+          0.6999
+        ],
+        "vertices": 282
+      }
+    },
+    {
+      "id": "ATT_SniperScope",
+      "file": "ATT_SniperScope.glb",
+      "properties": {
+        "source_weapon": "Sniper Rifle",
+        "slot": "Sights",
+        "size_mm": [
+          50.9,
+          63.9,
+          345.6
+        ],
+        "mount_offset_m": [
+          0.0025,
+          0.0715,
+          -0.036
+        ],
+        "vertices": 1971
+      }
+    },
+    {
+      "id": "ATT_SniperSuppressor",
+      "file": "ATT_SniperSuppressor.glb",
+      "properties": {
+        "source_weapon": "Sniper Rifle",
+        "slot": "BarrelAttachments",
+        "size_mm": [
+          71.2,
+          71.2,
+          354.9
+        ],
+        "mount_offset_m": [
+          -0.0,
+          0.013,
+          0.8317
+        ],
+        "vertices": 1053
+      }
+    }
+  ]
+}

@@ -1,0 +1,6349 @@
+[
+  {
+    "pack": "Characters",
+    "sha256": "1982c7f707415babe4babdf39b5b7a0f0802047d42de4b07ca8e54ff31d1d6a1",
+    "objects": [
+      {
+        "name": "Backdrop",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.0,
+          1.649999976158142,
+          11.0
+        ],
+        "dimensions": [
+          60.0,
+          22.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Scene Collection"
+        ],
+        "vertices": 4,
+        "materials": [
+          "Backdrop"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Camera",
+        "type": "CAMERA",
+        "parent": null,
+        "location": [
+          0.25,
+          -13.149999618530273,
+          2.049999952316284
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "name": "Camera_Closeup",
+        "type": "CAMERA",
+        "parent": null,
+        "location": [
+          3.5999999046325684,
+          -5.849999904632568,
+          1.0199999809265137
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "name": "Default NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Default NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Default NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Default NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Default NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2710381746292114,
+          1.3680633306503296
+        ],
+        "hidden": false,
+        "collections": [
+          "Default NPC"
+        ],
+        "vertices": 4104,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "Head",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Fill",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          6.0,
+          -6.75,
+          3.5
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "name": "Grillmaster NPC_Accessory",
+        "type": "MESH",
+        "parent": "RIG_Grillmaster NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.18426121771335602,
+          0.15420572459697723,
+          0.03743922710418701
+        ],
+        "hidden": false,
+        "collections": [
+          "Grillmaster NPC"
+        ],
+        "vertices": 356,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Grillmaster NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Grillmaster NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Grillmaster NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Grillmaster NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Grillmaster NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.18566080927848816,
+          0.16462823748588562,
+          0.10053014755249023
+        ],
+        "hidden": false,
+        "collections": [
+          "Grillmaster NPC"
+        ],
+        "vertices": 263,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Grillmaster NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Grillmaster NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2847672998905182,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "Grillmaster NPC"
+        ],
+        "vertices": 4469,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "LegUpper_L",
+          "Body",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Ground",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.0,
+          -1.75,
+          0.0
+        ],
+        "dimensions": [
+          80.0,
+          80.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Scene Collection"
+        ],
+        "vertices": 4,
+        "materials": [
+          "Ground"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Key",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          -5.0,
+          -7.75,
+          6.0
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "name": "Kiosk NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Kiosk NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Kiosk NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Kiosk NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Kiosk NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.2388123869895935,
+          0.18832607567310333,
+          0.3276503086090088
+        ],
+        "hidden": false,
+        "collections": [
+          "Kiosk NPC"
+        ],
+        "vertices": 773,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Kiosk NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Kiosk NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.3305564224720001,
+          1.1077719926834106
+        ],
+        "hidden": false,
+        "collections": [
+          "Kiosk NPC"
+        ],
+        "vertices": 3310,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "Body",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Label_Default NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          -0.7749999761581421,
+          -0.6200000047683716,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.4116770327091217,
+          0.05638280138373375,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Grillmaster NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          3.0999999046325684,
+          -2.369999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.5446630716323853,
+          0.05635000020265579,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Kiosk NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          -2.325000047683716,
+          -0.6200000047683716,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.35806402564048767,
+          0.05635000020265579,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Lighthouse NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          -3.875,
+          -0.6200000047683716,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.5267115235328674,
+          0.0741405040025711,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Military NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.325000047683716,
+          -0.6200000047683716,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.4178755283355713,
+          0.0741405040025711,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Military NPC 2",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.5499999523162842,
+          -4.119999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.4813900291919708,
+          0.0741405040025711,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_PlayerHolder",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          3.0999999046325684,
+          -4.119999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.42544254660606384,
+          0.07341600209474564,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Pufferfish NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          -3.0999999046325684,
+          -2.369999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.4750305414199829,
+          0.05638280138373375,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Roulette NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          -1.5499999523162842,
+          -4.119999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.45514702796936035,
+          0.05635000020265579,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Seagull NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          -3.0999999046325684,
+          -4.119999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.39614057540893555,
+          0.0741405040025711,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Slots NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.7749999761581421,
+          -0.6200000047683716,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.3331895172595978,
+          0.05635000020265579,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_StoreClerc NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          4.650000095367432,
+          -2.369999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.5353250503540039,
+          0.05635000020265579,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Swamp Daughter NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          3.875,
+          -0.6200000047683716,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.7371385097503662,
+          0.0741405040025711,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Swamp NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.5499999523162842,
+          -2.369999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.40789350867271423,
+          0.0741405040025711,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Wandering NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          -1.5499999523162842,
+          -2.369999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.5419260263442993,
+          0.0741405040025711,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_WeaponSeller NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.0,
+          -2.369999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.6425510048866272,
+          0.0741405040025711,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Label_Whale NPC",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.0,
+          -4.119999885559082,
+          0.004999999888241291
+        ],
+        "dimensions": [
+          0.39436954259872437,
+          0.05635000020265579,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Labels"
+        ]
+      },
+      {
+        "name": "Lighthouse NPC_Accessory",
+        "type": "MESH",
+        "parent": "RIG_Lighthouse NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.17708715796470642,
+          0.18691162765026093,
+          0.14600419998168945
+        ],
+        "hidden": false,
+        "collections": [
+          "Lighthouse NPC"
+        ],
+        "vertices": 654,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "MouthLower",
+          "MouthUpper",
+          "Body"
+        ]
+      },
+      {
+        "name": "Lighthouse NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Lighthouse NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Lighthouse NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Lighthouse NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Lighthouse NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.2110280841588974,
+          0.26470136642456055,
+          0.13053357601165771
+        ],
+        "hidden": false,
+        "collections": [
+          "Lighthouse NPC"
+        ],
+        "vertices": 466,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Lighthouse NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Lighthouse NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2757691740989685,
+          1.1099216938018799
+        ],
+        "hidden": false,
+        "collections": [
+          "Lighthouse NPC"
+        ],
+        "vertices": 3104,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Military NPC 2_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Military NPC 2",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Military NPC 2"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Military NPC 2_Hat",
+        "type": "MESH",
+        "parent": "RIG_Military NPC 2",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.22627149522304535,
+          0.22575896978378296,
+          0.15824484825134277
+        ],
+        "hidden": false,
+        "collections": [
+          "Military NPC 2"
+        ],
+        "vertices": 1327,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Military NPC 2_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Military NPC 2",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.28170156478881836,
+          1.1089811325073242
+        ],
+        "hidden": false,
+        "collections": [
+          "Military NPC 2"
+        ],
+        "vertices": 3145,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "Military NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Military NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Military NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Military NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Military NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.22627149522304535,
+          0.22575896978378296,
+          0.15824484825134277
+        ],
+        "hidden": false,
+        "collections": [
+          "Military NPC"
+        ],
+        "vertices": 1327,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Military NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Military NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.28170156478881836,
+          1.1089811325073242
+        ],
+        "hidden": false,
+        "collections": [
+          "Military NPC"
+        ],
+        "vertices": 3145,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "PlayerHolder_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_PlayerHolder",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "PlayerHolder"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "PlayerHolder_Outfit",
+        "type": "MESH",
+        "parent": "RIG_PlayerHolder",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2710381746292114,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "PlayerHolder"
+        ],
+        "vertices": 2774,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "Body",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Pufferfish NPC_Accessory",
+        "type": "MESH",
+        "parent": "RIG_Pufferfish NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.5600000619888306,
+          0.18637648224830627,
+          0.15136027336120605
+        ],
+        "hidden": false,
+        "collections": [
+          "Pufferfish NPC"
+        ],
+        "vertices": 724,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Pufferfish NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Pufferfish NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Pufferfish NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Pufferfish NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Pufferfish NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.254279762506485,
+          0.26649773120880127,
+          0.10979187488555908
+        ],
+        "hidden": false,
+        "collections": [
+          "Pufferfish NPC"
+        ],
+        "vertices": 539,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Pufferfish NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Pufferfish NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.3032064139842987,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "Pufferfish NPC"
+        ],
+        "vertices": 4148,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "RIG_Default NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          -0.7749999761581421,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Default NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Grillmaster NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          3.0999999046325684,
+          -1.75,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Grillmaster NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Kiosk NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          -2.325000047683716,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Kiosk NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Lighthouse NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          -3.875,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Lighthouse NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Military NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          2.325000047683716,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Military NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Military NPC 2",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          1.5499999523162842,
+          -3.5,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Military NPC 2"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_PlayerHolder",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          3.0999999046325684,
+          -3.5,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "PlayerHolder"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Pufferfish NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          -3.0999999046325684,
+          -1.75,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Pufferfish NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Roulette NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          -1.5499999523162842,
+          -3.5,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Roulette NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Seagull NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          -3.0999999046325684,
+          -3.5,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Seagull NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Slots NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          0.7749999761581421,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Slots NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_StoreClerc NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          4.650000095367432,
+          -1.75,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "StoreClerc NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Swamp Daughter NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          3.875,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Swamp Daughter NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Swamp NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          1.5499999523162842,
+          -1.75,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Swamp NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Wandering NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          -1.5499999523162842,
+          -1.75,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Wandering NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_WeaponSeller NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          0.0,
+          -1.75,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "WeaponSeller NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "RIG_Whale NPC",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          0.0,
+          -3.5,
+          0.0
+        ],
+        "dimensions": [
+          1.3400001525878906,
+          0.1749999076128006,
+          1.281000018119812
+        ],
+        "hidden": false,
+        "collections": [
+          "Whale NPC"
+        ],
+        "bones": [
+          "Body",
+          "Head",
+          "Eye_L",
+          "Eye_R",
+          "MouthUpper",
+          "MouthLower",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R"
+        ]
+      },
+      {
+        "name": "Rim",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          0.0,
+          4.25,
+          4.5
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "name": "Roulette NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Roulette NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Roulette NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Roulette NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Roulette NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.2086833268404007,
+          0.23256441950798035,
+          0.16703593730926514
+        ],
+        "hidden": false,
+        "collections": [
+          "Roulette NPC"
+        ],
+        "vertices": 1435,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Roulette NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Roulette NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2744194269180298,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "Roulette NPC"
+        ],
+        "vertices": 3196,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Seagull NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Seagull NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Seagull NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Seagull NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Seagull NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2759527564048767,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "Seagull NPC"
+        ],
+        "vertices": 2889,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Slots NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Slots NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Slots NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Slots NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Slots NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.19389505684375763,
+          0.1747700273990631,
+          0.1293330192565918
+        ],
+        "hidden": false,
+        "collections": [
+          "Slots NPC"
+        ],
+        "vertices": 348,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Slots NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Slots NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2744194269180298,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "Slots NPC"
+        ],
+        "vertices": 3196,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "StoreClerc NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_StoreClerc NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "StoreClerc NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "StoreClerc NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_StoreClerc NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.265159010887146,
+          0.22970011830329895,
+          0.25380945205688477
+        ],
+        "hidden": false,
+        "collections": [
+          "StoreClerc NPC"
+        ],
+        "vertices": 2186,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "StoreClerc NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_StoreClerc NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2759527564048767,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "StoreClerc NPC"
+        ],
+        "vertices": 3008,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Swamp Daughter NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Swamp Daughter NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Swamp Daughter NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Swamp Daughter NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Swamp Daughter NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.29508811235427856,
+          0.305559903383255,
+          0.3128228187561035
+        ],
+        "hidden": false,
+        "collections": [
+          "Swamp Daughter NPC"
+        ],
+        "vertices": 625,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Swamp Daughter NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Swamp Daughter NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.27469104528427124,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "Swamp Daughter NPC"
+        ],
+        "vertices": 3114,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "LegUpper_L",
+          "LegLower_L",
+          "Body",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Swamp NPC_Accessory",
+        "type": "MESH",
+        "parent": "RIG_Swamp NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1856795996427536,
+          0.13421040773391724,
+          0.12192940711975098
+        ],
+        "hidden": false,
+        "collections": [
+          "Swamp NPC"
+        ],
+        "vertices": 236,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper"
+        ]
+      },
+      {
+        "name": "Swamp NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Swamp NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Swamp NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Swamp NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Swamp NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.23213090002536774,
+          0.2718629240989685,
+          0.12405943870544434
+        ],
+        "hidden": false,
+        "collections": [
+          "Swamp NPC"
+        ],
+        "vertices": 406,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Swamp NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Swamp NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.27684929966926575,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "Swamp NPC"
+        ],
+        "vertices": 2841,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Wandering NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Wandering NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Wandering NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Wandering NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Wandering NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.2058333158493042,
+          0.2140655815601349,
+          0.345028281211853
+        ],
+        "hidden": false,
+        "collections": [
+          "Wandering NPC"
+        ],
+        "vertices": 522,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body"
+        ]
+      },
+      {
+        "name": "Wandering NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Wandering NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.28605949878692627,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "Wandering NPC"
+        ],
+        "vertices": 3366,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "WeaponSeller NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_WeaponSeller NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "WeaponSeller NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "WeaponSeller NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_WeaponSeller NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.194864884018898,
+          0.22155636548995972,
+          0.08970236778259277
+        ],
+        "hidden": false,
+        "collections": [
+          "WeaponSeller NPC"
+        ],
+        "vertices": 446,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "WeaponSeller NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_WeaponSeller NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2842833399772644,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "WeaponSeller NPC"
+        ],
+        "vertices": 2918,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      },
+      {
+        "name": "Whale NPC_Accessory",
+        "type": "MESH",
+        "parent": "RIG_Whale NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.17623354494571686,
+          0.18539032340049744,
+          0.09559750556945801
+        ],
+        "hidden": false,
+        "collections": [
+          "Whale NPC"
+        ],
+        "vertices": 398,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Whale NPC_CharacterHead",
+        "type": "MESH",
+        "parent": "RIG_Whale NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.1820957362651825,
+          0.1992991864681244,
+          0.2648085355758667
+        ],
+        "hidden": false,
+        "collections": [
+          "Whale NPC"
+        ],
+        "vertices": 1634,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head",
+          "Body",
+          "MouthLower",
+          "MouthUpper",
+          "Eye_L",
+          "Eye_R"
+        ]
+      },
+      {
+        "name": "Whale NPC_Hat",
+        "type": "MESH",
+        "parent": "RIG_Whale NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.2068823128938675,
+          0.2027471363544464,
+          0.27954161167144775
+        ],
+        "hidden": false,
+        "collections": [
+          "Whale NPC"
+        ],
+        "vertices": 1354,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Head"
+        ]
+      },
+      {
+        "name": "Whale NPC_Outfit",
+        "type": "MESH",
+        "parent": "RIG_Whale NPC",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2115974426269531,
+          0.2878515124320984,
+          1.1090270280838013
+        ],
+        "hidden": false,
+        "collections": [
+          "Whale NPC"
+        ],
+        "vertices": 3204,
+        "materials": [
+          "HowToFish_Palette"
+        ],
+        "groups": [
+          "Body",
+          "LegUpper_L",
+          "LegLower_L",
+          "Foot_L",
+          "ArmUpper_L",
+          "ArmLower_L",
+          "Hand_L",
+          "LegUpper_R",
+          "LegLower_R",
+          "Foot_R",
+          "ArmUpper_R",
+          "ArmLower_R",
+          "Hand_R"
+        ]
+      }
+    ],
+    "actions": [],
+    "images": [
+      {
+        "name": "Colors.png",
+        "path": "//_unity_extract\\out\\tex\\Colors.png",
+        "packed": true,
+        "size": [
+          32,
+          32
+        ]
+      }
+    ],
+    "texts": [
+      "README_reverse_engineering.txt"
+    ]
+  },
+  {
+    "pack": "Weapons",
+    "sha256": "c5e02aac1410b8224ca0874b6fa06a8c0503b7dad50af3073170c4e6150bf201",
+    "objects": [
+      {
+        "name": "AR_BarrelAttachments_AssaultRifleDefaultBarrel",
+        "type": "MESH",
+        "parent": "RIG_AR",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.02620546519756317,
+          0.024331487715244293,
+          0.11399993300437927
+        ],
+        "hidden": false,
+        "collections": [
+          "Assault Rifle"
+        ],
+        "vertices": 1185,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "AR_Body",
+        "type": "MESH",
+        "parent": "RIG_AR",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.07369797676801682,
+          0.2143528163433075,
+          0.766610860824585
+        ],
+        "hidden": false,
+        "collections": [
+          "Assault Rifle"
+        ],
+        "vertices": 10535,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "AR_Sights_AssaultRifleDefaultSight",
+        "type": "MESH",
+        "parent": "RIG_AR",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.029338877648115158,
+          0.08973658829927444,
+          0.4137619137763977
+        ],
+        "hidden": false,
+        "collections": [
+          "Assault Rifle"
+        ],
+        "vertices": 990,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Backdrop",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          3.1500000953674316,
+          3.200000047683716,
+          -0.9066058993339539
+        ],
+        "dimensions": [
+          18.0,
+          4.513211727142334,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ],
+        "vertices": 4,
+        "materials": [
+          "Backdrop"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Bait_Body_Badball",
+        "type": "MESH",
+        "parent": "WPN_Bait",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.5660018920898438,
+          0.6434657573699951,
+          0.6535627841949463
+        ],
+        "hidden": false,
+        "collections": [
+          "GroundBait"
+        ],
+        "vertices": 108,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Bait_Body_CrabCarcass",
+        "type": "MESH",
+        "parent": "WPN_Bait",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.21999740600585938,
+          0.04575610160827637,
+          0.17918863892555237
+        ],
+        "hidden": false,
+        "collections": [
+          "GroundBait"
+        ],
+        "vertices": 1618,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Bow_Body",
+        "type": "MESH",
+        "parent": "RIG_Bow",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.8866339921951294,
+          0.09093277156352997,
+          1.6939220428466797
+        ],
+        "hidden": false,
+        "collections": [
+          "Bow"
+        ],
+        "vertices": 1927,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": [
+          "Bow",
+          "BowUpper",
+          "BowLower",
+          "Arrow",
+          "String"
+        ]
+      },
+      {
+        "name": "Camera",
+        "type": "CAMERA",
+        "parent": null,
+        "location": [
+          3.1500000953674316,
+          -6.0,
+          -0.9066058993339539
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "CrabRod_Body",
+        "type": "MESH",
+        "parent": "RIG_CrabRod",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.5547307133674622,
+          0.057485662400722504,
+          0.08846402913331985
+        ],
+        "hidden": false,
+        "collections": [
+          "Crab Fishing Rod"
+        ],
+        "vertices": 1890,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": [
+          "RodEnd",
+          "Reel",
+          "RodBase",
+          "Button",
+          "ReelHandle",
+          "RodPart1"
+        ]
+      },
+      {
+        "name": "CrabRod_Body_Fry",
+        "type": "MESH",
+        "parent": "RIG_CrabRod",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.0006633400917053223,
+          0.006195593625307083,
+          0.0025990046560764313
+        ],
+        "hidden": false,
+        "collections": [
+          "Crab Fishing Rod"
+        ],
+        "vertices": 48,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Fill",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          7.5,
+          -4.0,
+          1.2000000476837158
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Key",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          -2.0,
+          -5.0,
+          3.200000047683716
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Knife_Body",
+        "type": "MESH",
+        "parent": "RIG_Knife",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.3249831199645996,
+          0.07351601123809814,
+          0.15728488564491272
+        ],
+        "hidden": false,
+        "collections": [
+          "Knife"
+        ],
+        "vertices": 2225,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Knuckles_Body",
+        "type": "MESH",
+        "parent": "RIG_Knuckles",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.06578412652015686,
+          0.10199529677629471,
+          0.09917375445365906
+        ],
+        "hidden": false,
+        "collections": [
+          "Brass Knuckles"
+        ],
+        "vertices": 824,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Label_Assault Rifle",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.1299999952316284,
+          0.019999999552965164,
+          -0.03684898838400841
+        ],
+        "dimensions": [
+          0.36990001797676086,
+          0.05253056436777115,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_Bow",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          4.579999923706055,
+          0.019999999552965164,
+          -0.9779294729232788
+        ],
+        "dimensions": [
+          0.13192501664161682,
+          0.05182500556111336,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_Brass Knuckles",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          4.579999923706055,
+          0.019999999552965164,
+          -1.630833387374878
+        ],
+        "dimensions": [
+          0.44812506437301636,
+          0.05182500556111336,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_Crab Fishing Rod",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          4.579999923706055,
+          0.019999999552965164,
+          -1.8846522569656372
+        ],
+        "dimensions": [
+          0.5148751139640808,
+          0.06907500326633453,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_Fishing Rod",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.1299999952316284,
+          0.019999999552965164,
+          -1.2123123407363892
+        ],
+        "dimensions": [
+          0.3396000266075134,
+          0.06840001046657562,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_GroundBait",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.1299999952316284,
+          0.019999999552965164,
+          -1.7202107906341553
+        ],
+        "dimensions": [
+          0.35167500376701355,
+          0.052500005811452866,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_Knife",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.1299999952316284,
+          0.019999999552965164,
+          -0.9087724685668945
+        ],
+        "dimensions": [
+          0.14970000088214874,
+          0.05253056436777115,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_Pistol",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.1299999952316284,
+          0.019999999552965164,
+          -0.25129184126853943
+        ],
+        "dimensions": [
+          0.1562250256538391,
+          0.05182500556111336,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_Shotgun",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          4.579999923706055,
+          0.019999999552965164,
+          -0.318637877702713
+        ],
+        "dimensions": [
+          0.2376750260591507,
+          0.06907500326633453,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_Smg",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.1299999952316284,
+          0.019999999552965164,
+          -0.5495078563690186
+        ],
+        "dimensions": [
+          0.12075001746416092,
+          0.06907500326633453,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_Sniper Rifle",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          4.579999923706055,
+          0.019999999552965164,
+          -0.05133163928985596
+        ],
+        "dimensions": [
+          0.3396000564098358,
+          0.06910556554794312,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Pistol_Body",
+        "type": "MESH",
+        "parent": "RIG_Pistol",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.03518770635128021,
+          0.15527543425559998,
+          0.21809230744838715
+        ],
+        "hidden": false,
+        "collections": [
+          "Pistol"
+        ],
+        "vertices": 3018,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "RIG_AR",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          1.713796615600586,
+          0.03110630065202713,
+          -0.03136177733540535
+        ],
+        "dimensions": [
+          0.3359159231185913,
+          0.2409151941537857,
+          0.7616879343986511
+        ],
+        "hidden": false,
+        "collections": [
+          "Assault Rifle"
+        ],
+        "bones": [
+          "Gun",
+          "r_IK",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip",
+          "l_IK",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "Slide",
+          "Mag"
+        ]
+      },
+      {
+        "name": "RIG_Bow",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          5.522377967834473,
+          1.0803341865539551e-07,
+          -0.8929845690727234
+        ],
+        "dimensions": [
+          1.2320613861083984,
+          0.39817169308662415,
+          0.999680757522583
+        ],
+        "hidden": false,
+        "collections": [
+          "Bow"
+        ],
+        "bones": [
+          "Bow",
+          "Arrow",
+          "r_IK",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "l_IK",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "String",
+          "BowUpper",
+          "BowLower"
+        ]
+      },
+      {
+        "name": "RIG_CrabRod",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          4.700181007385254,
+          0.00885305181145668,
+          -1.8854451179504395
+        ],
+        "dimensions": [
+          0.5103596448898315,
+          0.2726098895072937,
+          0.15068137645721436
+        ],
+        "hidden": false,
+        "collections": [
+          "Crab Fishing Rod"
+        ],
+        "bones": [
+          "RodBase",
+          "Reel",
+          "ReelHandle",
+          "Button",
+          "l_IK",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "r_IK",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip",
+          "RodPart1",
+          "RodEnd"
+        ]
+      },
+      {
+        "name": "RIG_Knife",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          1.4570904970169067,
+          0.001988602802157402,
+          -0.9245677590370178
+        ],
+        "dimensions": [
+          0.12583868205547333,
+          0.17004480957984924,
+          0.1794457733631134
+        ],
+        "hidden": false,
+        "collections": [
+          "Knife"
+        ],
+        "bones": [
+          "r_IK",
+          "Knife",
+          "l_IK",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip"
+        ]
+      },
+      {
+        "name": "RIG_Knuckles",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          4.7494401931762695,
+          0.00046171253779903054,
+          -1.63246750831604
+        ],
+        "dimensions": [
+          0.17340654134750366,
+          0.15974161028862,
+          0.1665450632572174
+        ],
+        "hidden": false,
+        "collections": [
+          "Brass Knuckles"
+        ],
+        "bones": [
+          "r_IK",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip",
+          "KnuckleRight",
+          "l_IK",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "KnuckleLeft"
+        ]
+      },
+      {
+        "name": "RIG_Pistol",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          1.326785922050476,
+          0.03418385982513428,
+          -0.251386821269989
+        ],
+        "dimensions": [
+          0.4457443654537201,
+          0.3020695745944977,
+          0.8202722072601318
+        ],
+        "hidden": false,
+        "collections": [
+          "Pistol"
+        ],
+        "bones": [
+          "Gun",
+          "r_IK",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "l_IK",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "Slide",
+          "Hammer",
+          "Trigger",
+          "Mag"
+        ]
+      },
+      {
+        "name": "RIG_Rod",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          1.642051339149475,
+          -0.3465171158313751,
+          -1.2369269132614136
+        ],
+        "dimensions": [
+          0.1833920031785965,
+          1.0087318420410156,
+          1.8817046880722046
+        ],
+        "hidden": false,
+        "collections": [
+          "Fishing Rod"
+        ],
+        "bones": [
+          "RodBase",
+          "RodPart1",
+          "RodPart2",
+          "RodPart3",
+          "RodPart4",
+          "RodPart5",
+          "RodPart6",
+          "Reel",
+          "Guard",
+          "Crank",
+          "CrankHandle",
+          "l_IK",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "r_IK",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip"
+        ]
+      },
+      {
+        "name": "RIG_Shotgun",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          4.874605178833008,
+          3.725290298461914e-09,
+          -0.276446133852005
+        ],
+        "dimensions": [
+          0.7002858519554138,
+          0.398171603679657,
+          0.23977787792682648
+        ],
+        "hidden": false,
+        "collections": [
+          "Shotgun"
+        ],
+        "bones": [
+          "Gun",
+          "Barrels",
+          "Latch",
+          "r_IK",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "l_IK",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "ShellL",
+          "ShellR"
+        ]
+      },
+      {
+        "name": "RIG_SMG",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          1.4045709371566772,
+          -0.00046133529394865036,
+          -0.49685433506965637
+        ],
+        "dimensions": [
+          0.812499463558197,
+          0.39817166328430176,
+          0.2873312830924988
+        ],
+        "hidden": false,
+        "collections": [
+          "Smg"
+        ],
+        "bones": [
+          "Gun",
+          "r_IK",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "l_IK",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "Mag",
+          "Bolt",
+          "Cover",
+          "Extender",
+          "ArmRest"
+        ]
+      },
+      {
+        "name": "RIG_Sniper",
+        "type": "ARMATURE",
+        "parent": null,
+        "location": [
+          5.147125720977783,
+          0.028813723474740982,
+          -0.04124683514237404
+        ],
+        "dimensions": [
+          0.38206619024276733,
+          0.2197970449924469,
+          0.809303879737854
+        ],
+        "hidden": false,
+        "collections": [
+          "Sniper Rifle"
+        ],
+        "bones": [
+          "Gun",
+          "r_IK",
+          "r_middle_low",
+          "r_middle_mid",
+          "r_middle_tip",
+          "r_ring_low",
+          "r_ring_mid",
+          "r_ring_tip",
+          "r_index_low",
+          "r_index_mid",
+          "r_index_tip",
+          "r_pinky_low",
+          "r_pinky_mid",
+          "r_pinky_tip",
+          "r_thumb_low",
+          "r_thumb_mid",
+          "r_thumb_tip",
+          "l_IK",
+          "l_middle_low",
+          "l_middle_mid",
+          "l_middle_tip",
+          "l_ring_low",
+          "l_ring_mid",
+          "l_ring_tip",
+          "l_index_low",
+          "l_index_mid",
+          "l_index_tip",
+          "l_pinky_low",
+          "l_pinky_mid",
+          "l_pinky_tip",
+          "l_thumb_low",
+          "l_thumb_mid",
+          "l_thumb_tip",
+          "MagRelease",
+          "Trigger",
+          "Bolt",
+          "Mag"
+        ]
+      },
+      {
+        "name": "Rim",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          3.0,
+          2.5999999046325684,
+          3.200000047683716
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Rod_Body",
+        "type": "MESH",
+        "parent": "RIG_Rod",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.12979495525360107,
+          1.143744707107544,
+          2.1029796600341797
+        ],
+        "hidden": false,
+        "collections": [
+          "Fishing Rod"
+        ],
+        "vertices": 2460,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": [
+          "RodBase",
+          "RodPart6",
+          "RodPart1",
+          "RodPart2",
+          "RodPart3",
+          "RodPart4",
+          "RodPart5",
+          "Reel",
+          "Guard",
+          "Crank",
+          "CrankHandle"
+        ]
+      },
+      {
+        "name": "Rod_Body_Fry",
+        "type": "MESH",
+        "parent": "RIG_Rod",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.0009677527705207467,
+          0.00583977997303009,
+          0.003572016954421997
+        ],
+        "hidden": false,
+        "collections": [
+          "Fishing Rod"
+        ],
+        "vertices": 48,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Shotgun_Body",
+        "type": "MESH",
+        "parent": "RIG_Shotgun",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.4564118981361389,
+          0.0728711262345314,
+          0.11194919049739838
+        ],
+        "hidden": false,
+        "collections": [
+          "Shotgun"
+        ],
+        "vertices": 3394,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "SMG_Body",
+        "type": "MESH",
+        "parent": "RIG_SMG",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.3148328959941864,
+          0.051853619515895844,
+          0.2412443310022354
+        ],
+        "hidden": false,
+        "collections": [
+          "Smg"
+        ],
+        "vertices": 3232,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Sniper_BarrelAttachments_SniperrifleDefaultBarrel",
+        "type": "MESH",
+        "parent": "RIG_Sniper",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.027098651975393295,
+          0.02709832414984703,
+          0.040299415588378906
+        ],
+        "hidden": false,
+        "collections": [
+          "Sniper Rifle"
+        ],
+        "vertices": 128,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Sniper_Body",
+        "type": "MESH",
+        "parent": "RIG_Sniper",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.10266327857971191,
+          0.17879870533943176,
+          1.1501084566116333
+        ],
+        "hidden": false,
+        "collections": [
+          "Sniper Rifle"
+        ],
+        "vertices": 6634,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Sniper_Sights_SniperIronSights",
+        "type": "MESH",
+        "parent": "RIG_Sniper",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.02238667942583561,
+          0.03757749870419502,
+          0.5425814986228943
+        ],
+        "hidden": false,
+        "collections": [
+          "Sniper Rifle"
+        ],
+        "vertices": 916,
+        "materials": [
+          "WPN_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Sun",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "WPN_Bait",
+        "type": "EMPTY",
+        "parent": null,
+        "location": [
+          1.5767810344696045,
+          -0.3109978437423706,
+          2.606119394302368
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "HowToFish_Weapons"
+        ]
+      }
+    ],
+    "actions": [],
+    "images": [
+      {
+        "name": "Colors.png",
+        "path": "//_unity_extract\\out\\tex\\Colors.png",
+        "packed": true,
+        "size": [
+          32,
+          32
+        ]
+      }
+    ],
+    "texts": [
+      "README_weapons.txt"
+    ]
+  },
+  {
+    "pack": "Attachments",
+    "sha256": "57afe02e994c75e3f4e149890b41d874ed897e80b6b3824559da8784379ace77",
+    "objects": [
+      {
+        "name": "ATT_AssaultRifleCompensator",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.25,
+          0.0,
+          -3.130000114440918
+        ],
+        "dimensions": [
+          0.022400029003620148,
+          0.01939897984266281,
+          0.04200008511543274
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 503,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_AssaultRifleLaser",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.25,
+          0.0,
+          -5.760000228881836
+        ],
+        "dimensions": [
+          0.02438672073185444,
+          0.02346714958548546,
+          0.056540340185165405
+        ],
+        "hidden": false,
+        "collections": [
+          "Lasers"
+        ],
+        "vertices": 718,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_AssaultRifleRedRot",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.25,
+          0.0,
+          -0.5
+        ],
+        "dimensions": [
+          0.03119843266904354,
+          0.04060542210936546,
+          0.04298972338438034
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 667,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_AssaultRifleScope",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.0,
+          -0.5
+        ],
+        "dimensions": [
+          0.050904177129268646,
+          0.063929982483387,
+          0.3456461727619171
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 1944,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_AssaultRifleSuppressor",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.0,
+          -3.130000114440918
+        ],
+        "dimensions": [
+          0.050455279648303986,
+          0.05045507848262787,
+          0.2914414703845978
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 1091,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_BowCompensator",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.0,
+          -3.130000114440918
+        ],
+        "dimensions": [
+          0.07922548055648804,
+          0.0407676063477993,
+          0.0418335385620594
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 489,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_BowLaser",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.0,
+          -5.760000228881836
+        ],
+        "dimensions": [
+          0.12625426054000854,
+          0.03259088099002838,
+          0.05412742495536804
+        ],
+        "hidden": false,
+        "collections": [
+          "Lasers"
+        ],
+        "vertices": 1195,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_BowRedDot",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.0,
+          -0.5
+        ],
+        "dimensions": [
+          0.2431647777557373,
+          0.07785429060459137,
+          0.05217200517654419
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 1015,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_BowScope",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.0,
+          -0.5
+        ],
+        "dimensions": [
+          0.3478845953941345,
+          0.11200441420078278,
+          0.0707484632730484
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 2265,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_BowSuppressor",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.0,
+          -3.130000114440918
+        ],
+        "dimensions": [
+          0.21990010142326355,
+          0.03801563382148743,
+          0.05041339620947838
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 216,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_PistolCompensator",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.0,
+          -3.130000114440918
+        ],
+        "dimensions": [
+          0.029633602127432823,
+          0.04724932461977005,
+          0.06688892841339111
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 850,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_PistolLaser",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.0,
+          -5.760000228881836
+        ],
+        "dimensions": [
+          0.028451289981603622,
+          0.02855726331472397,
+          0.08321613073348999
+        ],
+        "hidden": false,
+        "collections": [
+          "Lasers"
+        ],
+        "vertices": 794,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_PistolRedDot",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.0,
+          -0.5
+        ],
+        "dimensions": [
+          0.023392049595713615,
+          0.023942138999700546,
+          0.039666689932346344
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 620,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_PistolScope",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.25,
+          0.0,
+          -1.0800000429153442
+        ],
+        "dimensions": [
+          0.039592258632183075,
+          0.04972332715988159,
+          0.2688359022140503
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 1937,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_PistolSupressor",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.25,
+          0.0,
+          -3.7100000381469727
+        ],
+        "dimensions": [
+          0.032688479870557785,
+          0.04769812524318695,
+          0.22313560545444489
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 526,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_ShotgunCompensator",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.0,
+          -3.7100000381469727
+        ],
+        "dimensions": [
+          0.06652814149856567,
+          0.07148156315088272,
+          0.030728071928024292
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 988,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_ShotgunLaser",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.0,
+          -5.760000228881836
+        ],
+        "dimensions": [
+          0.05654032528400421,
+          0.02243574522435665,
+          0.02430906891822815
+        ],
+        "hidden": false,
+        "collections": [
+          "Lasers"
+        ],
+        "vertices": 918,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_ShotgunRedDot",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.0,
+          -1.0800000429153442
+        ],
+        "dimensions": [
+          0.027989709749817848,
+          0.031198419630527496,
+          0.03547608479857445
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 726,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_ShotgunScope",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.0,
+          -1.0800000429153442
+        ],
+        "dimensions": [
+          0.34564608335494995,
+          0.050903961062431335,
+          0.0729299783706665
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 1987,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_ShotgunSuppressor",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.0,
+          -3.7100000381469727
+        ],
+        "dimensions": [
+          0.19494688510894775,
+          0.0717596709728241,
+          0.0354120172560215
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 2034,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SMGCompensator",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.0,
+          -3.7100000381469727
+        ],
+        "dimensions": [
+          0.03822009265422821,
+          0.02038400247693062,
+          0.01765306480228901
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 531,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SMGLaser",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.0,
+          -5.760000228881836
+        ],
+        "dimensions": [
+          0.056540317833423615,
+          0.024386683478951454,
+          0.023467130959033966
+        ],
+        "hidden": false,
+        "collections": [
+          "Lasers"
+        ],
+        "vertices": 741,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SMGRedDot",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.0,
+          -1.0800000429153442
+        ],
+        "dimensions": [
+          0.04298970103263855,
+          0.031198423355817795,
+          0.04299772530794144
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 712,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SMGScope",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.0,
+          -1.0800000429153442
+        ],
+        "dimensions": [
+          0.34564608335494995,
+          0.05090394616127014,
+          0.0639299750328064
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 1975,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SMGSuppressor",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.0,
+          -3.7100000381469727
+        ],
+        "dimensions": [
+          0.3549467921257019,
+          0.07122355699539185,
+          0.07122354209423065
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 1050,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SniperLaser",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.25,
+          0.0,
+          -6.340000152587891
+        ],
+        "dimensions": [
+          0.024386676028370857,
+          0.024470895528793335,
+          0.05654031038284302
+        ],
+        "hidden": false,
+        "collections": [
+          "Lasers"
+        ],
+        "vertices": 716,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SniperRedDot",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.25,
+          0.0,
+          -1.659999966621399
+        ],
+        "dimensions": [
+          0.031198425218462944,
+          0.036605942994356155,
+          0.042989686131477356
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 669,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SniperrifleCompensator",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.0,
+          -4.289999961853027
+        ],
+        "dimensions": [
+          0.03402946516871452,
+          0.034029096364974976,
+          0.06262779235839844
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 282,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SniperScope",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.0,
+          -1.659999966621399
+        ],
+        "dimensions": [
+          0.05090397596359253,
+          0.0639299601316452,
+          0.34564608335494995
+        ],
+        "hidden": false,
+        "collections": [
+          "Sights"
+        ],
+        "vertices": 1971,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "ATT_SniperSuppressor",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.25,
+          0.0,
+          -4.289999961853027
+        ],
+        "dimensions": [
+          0.07122350484132767,
+          0.07122354209423065,
+          0.3549467921257019
+        ],
+        "hidden": false,
+        "collections": [
+          "Barrels"
+        ],
+        "vertices": 1053,
+        "materials": [
+          "ATT_Palette"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Backdrop",
+        "type": "MESH",
+        "parent": null,
+        "location": [
+          0.75,
+          3.0,
+          -3.880000114440918
+        ],
+        "dimensions": [
+          8.0,
+          9.260000228881836,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ],
+        "vertices": 4,
+        "materials": [
+          "Backdrop"
+        ],
+        "groups": []
+      },
+      {
+        "name": "Cam_Barrels",
+        "type": "CAMERA",
+        "parent": null,
+        "location": [
+          1.4880000352859497,
+          -5.0,
+          -3.509999990463257
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Cam_Lasers",
+        "type": "CAMERA",
+        "parent": null,
+        "location": [
+          1.4880000352859497,
+          -5.0,
+          -5.849999904632568
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Cam_Sights",
+        "type": "CAMERA",
+        "parent": null,
+        "location": [
+          1.4880000352859497,
+          -5.0,
+          -0.8799999952316284
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Camera",
+        "type": "CAMERA",
+        "parent": null,
+        "location": [
+          1.5499999523162842,
+          -5.0,
+          -3.880000114440918
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Fill",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          4.199999809265137,
+          -2.799999952316284,
+          0.4000000059604645
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Key",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          -1.7999999523162842,
+          -3.200000047683716,
+          2.200000047683716
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_126 x 33 x 54 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -5.99500036239624
+        ],
+        "dimensions": [
+          0.2581560015678406,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_195 x 72 x 35 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -3.944999933242798
+        ],
+        "dimensions": [
+          0.2581560015678406,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_22 x 19 x 42 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -3.365000009536743
+        ],
+        "dimensions": [
+          0.24620398879051208,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_220 x 38 x 50 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -3.365000009536743
+        ],
+        "dimensions": [
+          0.2642039954662323,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_23 x 24 x 40 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -0.7350000143051147
+        ],
+        "dimensions": [
+          0.24620398879051208,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_24 x 23 x 57 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -5.99500036239624
+        ],
+        "dimensions": [
+          0.24620398879051208,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_24 x 24 x 57 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -6.575000286102295
+        ],
+        "dimensions": [
+          0.24620398879051208,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_243 x 78 x 52 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -0.7350000143051147
+        ],
+        "dimensions": [
+          0.2642039954662323,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_28 x 29 x 83 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -5.99500036239624
+        ],
+        "dimensions": [
+          0.24620398879051208,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_28 x 31 x 35 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -1.315000057220459
+        ],
+        "dimensions": [
+          0.24620398879051208,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_30 x 47 x 67 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -3.365000009536743
+        ],
+        "dimensions": [
+          0.2451239824295044,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_31 x 37 x 43 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -1.8949999809265137
+        ],
+        "dimensions": [
+          0.2451239824295044,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_31 x 41 x 43 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -0.7350000143051147
+        ],
+        "dimensions": [
+          0.2451239824295044,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_33 x 48 x 223 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -3.944999933242798
+        ],
+        "dimensions": [
+          0.2631239891052246,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_34 x 34 x 63 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -4.525000095367432
+        ],
+        "dimensions": [
+          0.2451239824295044,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_346 x 51 x 64 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -1.315000057220459
+        ],
+        "dimensions": [
+          0.2631239891052246,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_346 x 51 x 73 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -1.315000057220459
+        ],
+        "dimensions": [
+          0.2631239891052246,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_348 x 112 x 71 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -0.7350000143051147
+        ],
+        "dimensions": [
+          0.28112396597862244,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_355 x 71 x 71 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -3.944999933242798
+        ],
+        "dimensions": [
+          0.2631239891052246,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_38 x 20 x 18 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -3.944999933242798
+        ],
+        "dimensions": [
+          0.2451239824295044,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_40 x 50 x 269 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -1.315000057220459
+        ],
+        "dimensions": [
+          0.26503199338912964,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_43 x 31 x 43 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -1.315000057220459
+        ],
+        "dimensions": [
+          0.24703198671340942,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_50 x 50 x 291 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -3.365000009536743
+        ],
+        "dimensions": [
+          0.2636280059814453,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_51 x 64 x 346 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -0.7350000143051147
+        ],
+        "dimensions": [
+          0.2636280059814453,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_51 x 64 x 346 mm.001",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -1.8949999809265137
+        ],
+        "dimensions": [
+          0.2636280059814453,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_57 x 22 x 24 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -5.99500036239624
+        ],
+        "dimensions": [
+          0.2456279844045639,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_57 x 24 x 23 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -5.99500036239624
+        ],
+        "dimensions": [
+          0.2456279844045639,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_67 x 71 x 31 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -3.944999933242798
+        ],
+        "dimensions": [
+          0.24584397673606873,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_71 x 71 x 355 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -4.525000095367432
+        ],
+        "dimensions": [
+          0.26366400718688965,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_79 x 41 x 42 mm",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -3.365000009536743
+        ],
+        "dimensions": [
+          0.24566398561000824,
+          0.025200000032782555,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_AssaultRifleCompensator",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -3.31000018119812
+        ],
+        "dimensions": [
+          0.43222203850746155,
+          0.038699112832546234,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_AssaultRifleLaser",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -5.940000057220459
+        ],
+        "dimensions": [
+          0.2883300185203552,
+          0.029417112469673157,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_AssaultRifleRedRot",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -0.6800000071525574
+        ],
+        "dimensions": [
+          0.32625603675842285,
+          0.029417112469673157,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_AssaultRifleScope",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -0.6800000071525574
+        ],
+        "dimensions": [
+          0.297402024269104,
+          0.038699112832546234,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_AssaultRifleSuppressor",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -3.31000018119812
+        ],
+        "dimensions": [
+          0.3880380392074585,
+          0.038699112832546234,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_BARRELS  (12)",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.0,
+          0.019999999552965164,
+          -2.4700000286102295
+        ],
+        "dimensions": [
+          0.4461749792098999,
+          0.06930000334978104,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_BowCompensator",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -3.31000018119812
+        ],
+        "dimensions": [
+          0.3092460334300995,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_BowLaser",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -5.940000057220459
+        ],
+        "dimensions": [
+          0.16535401344299316,
+          0.02902200073003769,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_BowRedDot",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -0.6800000071525574
+        ],
+        "dimensions": [
+          0.20941202342510223,
+          0.02902200073003769,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_BowScope",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -0.6800000071525574
+        ],
+        "dimensions": [
+          0.17442600429058075,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_BowSuppressor",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -3.31000018119812
+        ],
+        "dimensions": [
+          0.26506203413009644,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_LASERS  (6)",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.0,
+          0.019999999552965164,
+          -5.099999904632568
+        ],
+        "dimensions": [
+          0.3555750548839569,
+          0.06930000334978104,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_PistolCompensator",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -3.31000018119812
+        ],
+        "dimensions": [
+          0.3255840539932251,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_PistolLaser",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -5.940000057220459
+        ],
+        "dimensions": [
+          0.18169201910495758,
+          0.02902200073003769,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_PistolRedDot",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -0.6800000071525574
+        ],
+        "dimensions": [
+          0.22575001418590546,
+          0.02902200073003769,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_PistolScope",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -1.2599999904632568
+        ],
+        "dimensions": [
+          0.19076402485370636,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_PistolSupressor",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -3.890000104904175
+        ],
+        "dimensions": [
+          0.26040005683898926,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_ShotgunCompensator",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -3.890000104904175
+        ],
+        "dimensions": [
+          0.3710280656814575,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_ShotgunLaser",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -5.940000057220459
+        ],
+        "dimensions": [
+          0.22713603079319,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_ShotgunRedDot",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -1.2599999904632568
+        ],
+        "dimensions": [
+          0.2711940109729767,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_ShotgunScope",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -1.2599999904632568
+        ],
+        "dimensions": [
+          0.2362080216407776,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_ShotgunSuppressor",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.7300000190734863,
+          0.019999999552965164,
+          -3.890000104904175
+        ],
+        "dimensions": [
+          0.3268440365791321,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SIGHTS  (12)",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.0,
+          0.019999999552965164,
+          0.1599999964237213
+        ],
+        "dimensions": [
+          0.4002750515937805,
+          0.06930000334978104,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SMGCompensator",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -3.890000104904175
+        ],
+        "dimensions": [
+          0.31680601835250854,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SMGLaser",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          2.109999895095825,
+          0.019999999552965164,
+          -5.940000057220459
+        ],
+        "dimensions": [
+          0.17291401326656342,
+          0.029400000348687172,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SMGRedDot",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -1.2599999904632568
+        ],
+        "dimensions": [
+          0.21697202324867249,
+          0.029400000348687172,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SMGScope",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -1.2599999904632568
+        ],
+        "dimensions": [
+          0.181986004114151,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SMGSuppressor",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          1.4900000095367432,
+          0.019999999552965164,
+          -3.890000104904175
+        ],
+        "dimensions": [
+          0.2726220488548279,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SniperLaser",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -6.519999980926514
+        ],
+        "dimensions": [
+          0.19698001444339752,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SniperRedDot",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -1.8399999141693115
+        ],
+        "dimensions": [
+          0.2410380244255066,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SniperrifleCompensator",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -4.46999979019165
+        ],
+        "dimensions": [
+          0.40651801228523254,
+          0.038699112832546234,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SniperScope",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.8700000047683716,
+          0.019999999552965164,
+          -1.8399999141693115
+        ],
+        "dimensions": [
+          0.2060520052909851,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Label_SniperSuppressor",
+        "type": "FONT",
+        "parent": null,
+        "location": [
+          0.25,
+          0.019999999552965164,
+          -4.46999979019165
+        ],
+        "dimensions": [
+          0.2966880202293396,
+          0.0386819988489151,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Rim",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          1.2000000476837158,
+          2.200000047683716,
+          2.4000000953674316
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      },
+      {
+        "name": "Sun",
+        "type": "LIGHT",
+        "parent": null,
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hidden": false,
+        "collections": [
+          "Studio"
+        ]
+      }
+    ],
+    "actions": [],
+    "images": [
+      {
+        "name": "Colors.png",
+        "path": "//_unity_extract\\out\\tex\\Colors.png",
+        "packed": true,
+        "size": [
+          32,
+          32
+        ]
+      }
+    ],
+    "texts": [
+      "README_attachments.txt"
+    ]
+  }
+]

@@ -1,0 +1,574 @@
+{
+  "brickBrown": {
+    "name": "brickBrown",
+    "set": "red_brick",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "graniteBase": {
+    "name": "graniteBase",
+    "set": "large_sandstone_blocks",
+    "color": [
+      0.78,
+      0.72,
+      0.6
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "limestone": {
+    "name": "limestone",
+    "set": "large_sandstone_blocks",
+    "color": [
+      0.78,
+      0.72,
+      0.6
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "tenement_steel": {
+    "name": "tenement:steel",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.5,
+    "metal": 0.5,
+    "glow": 0
+  },
+  "paintFlat": {
+    "name": "paintFlat",
+    "set": null,
+    "color": [
+      0.65,
+      0.65,
+      0.62
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "signs": {
+    "name": "signs",
+    "set": null,
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.75,
+    "metal": 0,
+    "glow": 0,
+    "atlas": "signs.png",
+    "masked": false
+  },
+  "rollGate": {
+    "name": "rollGate",
+    "set": "metal_plate_02",
+    "color": [
+      0.22,
+      0.24,
+      0.25
+    ],
+    "rough": 0.68,
+    "metal": 0.45,
+    "glow": 0
+  },
+  "tenement_cornice": {
+    "name": "tenement:cornice",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.54,
+    "metal": 0.1,
+    "glow": 0
+  },
+  "roofBlack": {
+    "name": "roofBlack",
+    "set": "metal_plate_02",
+    "color": [
+      0.22,
+      0.24,
+      0.25
+    ],
+    "rough": 0.68,
+    "metal": 0.45,
+    "glow": 0
+  },
+  "roofSilver": {
+    "name": "roofSilver",
+    "set": "metal_plate_02",
+    "color": [
+      0.22,
+      0.24,
+      0.25
+    ],
+    "rough": 0.68,
+    "metal": 0.45,
+    "glow": 0
+  },
+  "tenement_void": {
+    "name": "tenement:void",
+    "set": null,
+    "color": [
+      0.025,
+      0.045,
+      0.055
+    ],
+    "rough": 0.94,
+    "metal": 0,
+    "glow": 0
+  },
+  "tenement_glass": {
+    "name": "tenement:glass",
+    "set": null,
+    "color": [
+      0.025,
+      0.045,
+      0.055
+    ],
+    "rough": 0.17,
+    "metal": 0.5,
+    "glow": 0
+  },
+  "tenement_shade": {
+    "name": "tenement:shade",
+    "set": null,
+    "color": [
+      0.65,
+      0.65,
+      0.62
+    ],
+    "rough": 0.88,
+    "metal": 0,
+    "glow": 0
+  },
+  "tenement_sash": {
+    "name": "tenement:sash",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.46,
+    "metal": 0.03,
+    "glow": 0
+  },
+  "glass": {
+    "name": "glass",
+    "set": null,
+    "color": [
+      0.025,
+      0.045,
+      0.055
+    ],
+    "rough": 0.22,
+    "metal": 0.35,
+    "glow": 0
+  },
+  "steelDark": {
+    "name": "steelDark",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.53,
+    "metal": 0.4,
+    "glow": 0
+  },
+  "shopFill": {
+    "name": "shopFill",
+    "set": null,
+    "color": [
+      0.62,
+      0.39,
+      0.16
+    ],
+    "rough": 0.5,
+    "metal": 0,
+    "glow": 1.2
+  },
+  "litWindow": {
+    "name": "litWindow",
+    "set": null,
+    "color": [
+      0.62,
+      0.39,
+      0.16
+    ],
+    "rough": 0.5,
+    "metal": 0,
+    "glow": 1.2
+  },
+  "doorPaint": {
+    "name": "doorPaint",
+    "set": null,
+    "color": [
+      0.65,
+      0.65,
+      0.62
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "tenement_iron": {
+    "name": "tenement:iron",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.66,
+    "metal": 0.22,
+    "glow": 0
+  },
+  "stucco": {
+    "name": "stucco",
+    "set": "white_stucco",
+    "color": [
+      0.68,
+      0.68,
+      0.64
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "aluminum": {
+    "name": "aluminum",
+    "set": null,
+    "color": [
+      0.45,
+      0.48,
+      0.5
+    ],
+    "rough": 0.35,
+    "metal": 0.8,
+    "glow": 0
+  },
+  "brickRed": {
+    "name": "brickRed",
+    "set": "red_brick",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "brickTan": {
+    "name": "brickTan",
+    "set": "brown_brick_02",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "brickPaintedCream": {
+    "name": "brickPaintedCream",
+    "set": "red_brick",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "rollGateTagged": {
+    "name": "rollGateTagged",
+    "set": "metal_plate_02",
+    "color": [
+      0.22,
+      0.24,
+      0.25
+    ],
+    "rough": 0.68,
+    "metal": 0.45,
+    "glow": 0
+  },
+  "concrete": {
+    "name": "concrete",
+    "set": "white_stucco",
+    "color": [
+      0.68,
+      0.68,
+      0.64
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "brickPaintedRed": {
+    "name": "brickPaintedRed",
+    "set": "red_brick",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "awning": {
+    "name": "awning",
+    "set": null,
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.9,
+    "metal": 0,
+    "glow": 0,
+    "atlas": "awning.png",
+    "masked": false
+  },
+  "loft_brickParty": {
+    "name": "loft:brickParty",
+    "set": "red_brick",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.95,
+    "metal": 0,
+    "glow": 0
+  },
+  "loft_iron": {
+    "name": "loft:iron",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.76,
+    "metal": 0.44,
+    "glow": 0
+  },
+  "spandrel": {
+    "name": "spandrel",
+    "set": null,
+    "color": [
+      0.65,
+      0.65,
+      0.62
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "glassCurtain": {
+    "name": "glassCurtain",
+    "set": null,
+    "color": [
+      0.025,
+      0.045,
+      0.055
+    ],
+    "rough": 0.22,
+    "metal": 0.35,
+    "glow": 0
+  },
+  "loft_sash": {
+    "name": "loft:sash",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.52,
+    "metal": 0.34,
+    "glow": 0
+  },
+  "loft_glassInd": {
+    "name": "loft:glassInd",
+    "set": null,
+    "color": [
+      0.025,
+      0.045,
+      0.055
+    ],
+    "rough": 0.17,
+    "metal": 0.42,
+    "glow": 0
+  },
+  "loft_ghostsign": {
+    "name": "loft:ghostsign",
+    "set": null,
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.97,
+    "metal": 0,
+    "glow": 0,
+    "atlas": "loft_ghostsign.png",
+    "masked": true
+  },
+  "steelBlack": {
+    "name": "steelBlack",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.53,
+    "metal": 0.4,
+    "glow": 0
+  },
+  "woodStave": {
+    "name": "woodStave",
+    "set": null,
+    "color": [
+      0.22,
+      0.12,
+      0.06
+    ],
+    "rough": 0.85,
+    "metal": 0,
+    "glow": 0
+  },
+  "brickOrange": {
+    "name": "brickOrange",
+    "set": "brown_brick_02",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "brownstoneDark": {
+    "name": "brownstoneDark",
+    "set": "large_sandstone_blocks",
+    "color": [
+      0.78,
+      0.72,
+      0.6
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "terracotta": {
+    "name": "terracotta",
+    "set": "large_sandstone_blocks",
+    "color": [
+      0.78,
+      0.72,
+      0.6
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "mixeduse_ad": {
+    "name": "mixeduse:ad",
+    "set": null,
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "rough": 0.95,
+    "metal": 0,
+    "glow": 0,
+    "atlas": "mixeduse_ad.png",
+    "masked": true
+  },
+  "cornicePaint": {
+    "name": "cornicePaint",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.53,
+    "metal": 0.4,
+    "glow": 0
+  },
+  "windowFrame": {
+    "name": "windowFrame",
+    "set": null,
+    "color": [
+      0.65,
+      0.65,
+      0.62
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  },
+  "roomFill": {
+    "name": "roomFill",
+    "set": null,
+    "color": [
+      0.62,
+      0.39,
+      0.16
+    ],
+    "rough": 0.5,
+    "metal": 0,
+    "glow": 1.2
+  },
+  "ironwork": {
+    "name": "ironwork",
+    "set": null,
+    "color": [
+      0.1,
+      0.11,
+      0.12
+    ],
+    "rough": 0.53,
+    "metal": 0.4,
+    "glow": 0
+  },
+  "canvasFlat": {
+    "name": "canvasFlat",
+    "set": null,
+    "color": [
+      0.65,
+      0.65,
+      0.62
+    ],
+    "rough": 0.8,
+    "metal": 0,
+    "glow": 0
+  }
+}

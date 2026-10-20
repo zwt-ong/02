@@ -1,0 +1,93 @@
+{
+  "asphalt_02": {
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "size_m": [
+      3.000000238418579,
+      3.0
+    ],
+    "maps": {
+      "color": "SourceArt/Street/asphalt_02/asphalt_02_color.jpg",
+      "normal": "SourceArt/Street/asphalt_02/asphalt_02_normal.jpg",
+      "arm": "SourceArt/Street/asphalt_02/asphalt_02_arm.jpg"
+    }
+  },
+  "concrete_pavement": {
+    "source": "https://polyhaven.com/a/concrete_pavement",
+    "license": "CC0-1.0",
+    "size_m": [
+      1.8000000715255737,
+      1.8000000715255737
+    ],
+    "maps": {
+      "color": "SourceArt/Street/concrete_pavement/concrete_pavement_color.jpg",
+      "normal": "SourceArt/Street/concrete_pavement/concrete_pavement_normal.jpg",
+      "arm": "SourceArt/Street/concrete_pavement/concrete_pavement_arm.jpg"
+    }
+  },
+  "red_brick": {
+    "source": "https://polyhaven.com/a/red_brick",
+    "license": "CC0-1.0",
+    "size_m": [
+      1.399999976158142,
+      1.399999976158142
+    ],
+    "maps": {
+      "color": "SourceArt/Street/red_brick/red_brick_color.jpg",
+      "normal": "SourceArt/Street/red_brick/red_brick_normal.jpg",
+      "arm": "SourceArt/Street/red_brick/red_brick_arm.jpg"
+    }
+  },
+  "brown_brick_02": {
+    "source": "https://polyhaven.com/a/brown_brick_02",
+    "license": "CC0-1.0",
+    "size_m": [
+      1.0,
+      1.0
+    ],
+    "maps": {
+      "color": "SourceArt/Street/brown_brick_02/brown_brick_02_color.jpg",
+      "normal": "SourceArt/Street/brown_brick_02/brown_brick_02_normal.jpg",
+      "arm": "SourceArt/Street/brown_brick_02/brown_brick_02_arm.jpg"
+    }
+  },
+  "large_sandstone_blocks": {
+    "source": "https://polyhaven.com/a/large_sandstone_blocks",
+    "license": "CC0-1.0",
+    "size_m": [
+      3.0,
+      3.000000238418579
+    ],
+    "maps": {
+      "color": "SourceArt/Street/large_sandstone_blocks/large_sandstone_blocks_color.jpg",
+      "normal": "SourceArt/Street/large_sandstone_blocks/large_sandstone_blocks_normal.jpg",
+      "arm": "SourceArt/Street/large_sandstone_blocks/large_sandstone_blocks_arm.jpg"
+    }
+  },
+  "white_stucco": {
+    "source": "https://polyhaven.com/a/white_stucco",
+    "license": "CC0-1.0",
+    "size_m": [
+      1.9980629682540894,
+      1.9980640411376953
+    ],
+    "maps": {
+      "color": "SourceArt/Street/white_stucco/white_stucco_color.jpg",
+      "normal": "SourceArt/Street/white_stucco/white_stucco_normal.jpg",
+      "arm": "SourceArt/Street/white_stucco/white_stucco_arm.jpg"
+    }
+  },
+  "metal_plate_02": {
+    "source": "https://polyhaven.com/a/metal_plate_02",
+    "license": "CC0-1.0",
+    "size_m": [
+      2.0,
+      2.0
+    ],
+    "maps": {
+      "color": "SourceArt/Street/metal_plate_02/metal_plate_02_color.jpg",
+      "normal": "SourceArt/Street/metal_plate_02/metal_plate_02_normal.jpg",
+      "arm": "SourceArt/Street/metal_plate_02/metal_plate_02_arm.jpg"
+    }
+  }
+}

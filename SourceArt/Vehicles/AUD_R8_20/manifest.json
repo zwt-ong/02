@@ -1,0 +1,313 @@
+{
+  "vehicle": "AUD_R8_20",
+  "archive": "C:\\Users\\z1880\\Downloads\\FH6_Rip_full.zip",
+  "entry": "FH6_Rip/glb/AUD_R8_20.glb",
+  "source_sha256": "f763f84a1527d437f1c0a712971365e200db58d5cad3d6ea91ebd171343b641e",
+  "source_meshes": 416,
+  "source_materials": 202,
+  "textures": 0,
+  "adapter_version": 3,
+  "materials": [
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.699999988079071,
+          "clearcoatRoughnessFactor": 0.03999999910593033
+        },
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2622506618499756,
+          0.2746773064136505,
+          0.2961382567882538,
+          1
+        ],
+        "metallicFactor": 0.15000000596046448,
+        "roughnessFactor": 0.30000001192092896
+      },
+      "name": "VMat_00"
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4399999976158142,
+          0.44999998807907104,
+          0.4699999988079071,
+          1
+        ],
+        "metallicFactor": 0.949999988079071,
+        "roughnessFactor": 0.30000001192092896
+      },
+      "name": "VMat_01"
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.02199999988079071,
+          0.02199999988079071,
+          0.024000000208616257,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.800000011920929
+      },
+      "name": "VMat_02"
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.03500000014901161,
+          0.03500000014901161,
+          0.03799999877810478,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8999999761581421
+      },
+      "name": "VMat_03"
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.5
+        },
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.02500000037252903,
+          0.02500000037252903,
+          0.02800000086426735,
+          1
+        ],
+        "metallicFactor": 0.3499999940395355,
+        "roughnessFactor": 0.3199999928474426
+      },
+      "name": "VMat_04"
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.014000000432133675,
+          0.014000000432133675,
+          0.01600000075995922,
+          1
+        ],
+        "metallicFactor": 0.15000000596046448,
+        "roughnessFactor": 0.4000000059604645
+      },
+      "name": "VMat_05"
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.11999999731779099,
+          0.11999999731779099,
+          0.125,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "name": "VMat_06"
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.8100000023841858,
+          0.8399999737739563,
+          1
+        ],
+        "roughnessFactor": 0.07000000029802322
+      },
+      "name": "VMat_07"
+    },
+    {
+      "doubleSided": true,
+      "emissiveFactor": [
+        0.5100000345706945,
+        0.5280000181198119,
+        0.5700000154972074
+      ],
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.75,
+          0.7799999713897705,
+          0.800000011920929,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.10000000149011612
+      },
+      "name": "VMat_08"
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_transmission": {
+          "transmissionFactor": 0.8500000238418579
+        },
+        "KHR_materials_specular": {
+          "specularFactor": 0.800000011920929
+        },
+        "KHR_materials_ior": {
+          "ior": 1.4500000476837158
+        }
+      },
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.30000001192092896,
+          0.36000001430511475,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.029999999329447746
+      },
+      "name": "VMat_09"
+    }
+  ],
+  "parts": [
+    {
+      "name": "Body",
+      "file": "SM_Body.glb",
+      "triangles": 266406,
+      "sections": 10,
+      "source_parts": 364,
+      "pivot_cm": [
+        0,
+        0,
+        0
+      ],
+      "radius_cm": 0,
+      "synthetic": false
+    },
+    {
+      "name": "WheelLF",
+      "file": "SM_WheelLF.glb",
+      "triangles": 8260,
+      "sections": 5,
+      "source_parts": 13,
+      "pivot_cm": [
+        127.18966007232666,
+        -70.94721496105194,
+        31.85451775789261
+      ],
+      "radius_cm": 32.97291621565819,
+      "synthetic": false
+    },
+    {
+      "name": "WheelLR",
+      "file": "SM_WheelLR.glb",
+      "triangles": 8260,
+      "sections": 5,
+      "source_parts": 13,
+      "pivot_cm": [
+        -152.288818359375,
+        -71.72028124332428,
+        34.19690057635307
+      ],
+      "radius_cm": 32.97291845083237,
+      "synthetic": false
+    },
+    {
+      "name": "WheelRF",
+      "file": "SM_WheelRF.glb",
+      "triangles": 8260,
+      "sections": 5,
+      "source_parts": 13,
+      "pivot_cm": [
+        127.49471664428711,
+        71.06306552886963,
+        31.767547875642776
+      ],
+      "radius_cm": 32.97291696071625,
+      "synthetic": false
+    },
+    {
+      "name": "WheelRR",
+      "file": "SM_WheelRR.glb",
+      "triangles": 8260,
+      "sections": 5,
+      "source_parts": 13,
+      "pivot_cm": [
+        -152.1963655948639,
+        71.67572379112244,
+        34.18098762631416
+      ],
+      "radius_cm": 32.97291696071625,
+      "synthetic": false
+    }
+  ],
+  "removed_parts": [],
+  "repairs": [],
+  "body_bounds_cm": {
+    "min": [
+      -211.20214462280273,
+      -102.50259637832642,
+      9.053830057382584
+    ],
+    "max": [
+      230.69305419921875,
+      102.5025486946106,
+      121.86660543084145
+    ]
+  },
+  "total_triangles": 299446,
+  "removed_triangles": 0,
+  "driver_view_cm": [
+    -20,
+    -36,
+    95.05595223605633
+  ]
+}

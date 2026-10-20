@@ -1,0 +1,225 @@
+{
+  "repository": "https://github.com/mkturkcan/valdrada",
+  "commit": "2724c7938f20e068748ad1fd66e907d2bc662e3e",
+  "scope": "MIT standalone building generators only; original NightBlock layout, no OSM data",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/LICENSE",
+      "file": "ThirdParty\\Valdrada\\LICENSE",
+      "sha256": "fe32c8c9731850e25cc60eae765567b536a51ff9e7884b2020a05abe2b2ea48a",
+      "bytes": 1077
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/LICENSING.md",
+      "file": "ThirdParty\\Valdrada\\LICENSING.md",
+      "sha256": "42acd0a54721fad1f3cd65cfb5a84a38964e0ede7d9885ee6e3c4eda39fbf825",
+      "bytes": 7648
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/geo.js",
+      "file": "ThirdParty\\Valdrada\\src\\geo.js",
+      "sha256": "e22923054f003ca697473aae22ef5f4f3a0aab3e5a34d079a30d30d389a10997",
+      "bytes": 6305
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/batcher.js",
+      "file": "ThirdParty\\Valdrada\\src\\batcher.js",
+      "sha256": "3ccec4316ffd9d21992b66f65e4d42e5291c06bd19ed405d45474bb2f7bb9768",
+      "bytes": 6722
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/kit.js",
+      "file": "ThirdParty\\Valdrada\\src\\kit.js",
+      "sha256": "291cf41fb3fc45484c271c8619052369349ad2580aa31627d5e8b899c24e2d0b",
+      "bytes": 75561
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/rng.js",
+      "file": "ThirdParty\\Valdrada\\src\\rng.js",
+      "sha256": "f6df5881c0741bdbecf7e03676d40e858970361e0907ecea9c97223738cd34f3",
+      "bytes": 1349
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/buildings/lib.js",
+      "file": "ThirdParty\\Valdrada\\src\\buildings\\lib.js",
+      "sha256": "019d8e3e2c7c01f2549c585b38c41cc66f7375509bf53f8954ff7f486c1777fc",
+      "bytes": 10511
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/buildings/tenement.js",
+      "file": "ThirdParty\\Valdrada\\src\\buildings\\tenement.js",
+      "sha256": "e616de7d1f3dd6a6fec2392d36093df8efb4ab014a50a623a782e9b61e8c938b",
+      "bytes": 53092
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/buildings/brownstone.js",
+      "file": "ThirdParty\\Valdrada\\src\\buildings\\brownstone.js",
+      "sha256": "49bb17158eec40c782af6195c7a5b945abca31018b7de2b08461658cc9013a0d",
+      "bytes": 47965
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/buildings/loft.js",
+      "file": "ThirdParty\\Valdrada\\src\\buildings\\loft.js",
+      "sha256": "382d3708f1f2c5cec19d5728ff8901638b3ce496e90eb880552fbaa21b0dc6ce",
+      "bytes": 48562
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/buildings/mixeduse.js",
+      "file": "ThirdParty\\Valdrada\\src\\buildings\\mixeduse.js",
+      "sha256": "24f3ee90621959618e6bafcf0fd3662b545caa1e3bf6b77d4f48b1d700aaf8d2",
+      "bytes": 61287
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/buildings/deco.js",
+      "file": "ThirdParty\\Valdrada\\src\\buildings\\deco.js",
+      "sha256": "b2b3054a036e4217d3359748f4ba78fec3927da4631233bc888d57aabd4720be",
+      "bytes": 73044
+    },
+    {
+      "url": "https://registry.npmjs.org/three/-/three-0.185.1.tgz",
+      "sha256": "a2143f5bf978bd3470a51024b2b6bdd581913ba8f36ff1538d433f3a95adf2df",
+      "integrity": "sha512-5aojFCXKwnjBRZvUnt3WFfEcvUJgkN5LlijRFN95hMy8WVkG4I0QNcJE+OuWvuJ0bOdStrbfXn0pkd6/QyiAlg=="
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+      "file": "SourceArt\\Street\\asphalt_02\\asphalt_02_color.jpg",
+      "sha256": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c",
+      "bytes": 3075676
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_gl_2k.jpg",
+      "file": "SourceArt\\Street\\asphalt_02\\asphalt_02_normal.jpg",
+      "sha256": "ffe49db71a0fd34c1e259625df66a302a237597d6ef655307987ec4e45bc6f21",
+      "bytes": 4943950
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_arm_2k.jpg",
+      "file": "SourceArt\\Street\\asphalt_02\\asphalt_02_arm.jpg",
+      "sha256": "ed70e88640e4ed51cf1c3e57cb20db26983599b20b867c2526439e3a2c849fea",
+      "bytes": 1299186
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement/concrete_pavement_diff_2k.jpg",
+      "file": "SourceArt\\Street\\concrete_pavement\\concrete_pavement_color.jpg",
+      "sha256": "e5a1cecfe7765cc0b24a6ab0abf492bd21c9e7af64e97fc46ef6021d0645fbd3",
+      "bytes": 3817566
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement/concrete_pavement_nor_gl_2k.jpg",
+      "file": "SourceArt\\Street\\concrete_pavement\\concrete_pavement_normal.jpg",
+      "sha256": "72def937e418ccc9d7736c9b1f51ae22a127fa2a53a54f4d1fe4d3cf828b781c",
+      "bytes": 5179971
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement/concrete_pavement_arm_2k.jpg",
+      "file": "SourceArt\\Street\\concrete_pavement\\concrete_pavement_arm.jpg",
+      "sha256": "1ee3ab8013a6204c739b40ef9b87ccfdff32711525bccf94ee9b3c171aa731f6",
+      "bytes": 3465289
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_diff_2k.jpg",
+      "file": "SourceArt\\Street\\red_brick\\red_brick_color.jpg",
+      "sha256": "a1ae5ba7e63026971ceaf68ebbcf8982d9c2dadde1c99996c49b8ac1160af995",
+      "bytes": 3169072
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_nor_gl_2k.jpg",
+      "file": "SourceArt\\Street\\red_brick\\red_brick_normal.jpg",
+      "sha256": "dd2ce5b5c42f04f02fce555d53eae42503733a0a42e76ae9a18bfb9d0680da5b",
+      "bytes": 4327452
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_arm_2k.jpg",
+      "file": "SourceArt\\Street\\red_brick\\red_brick_arm.jpg",
+      "sha256": "2e732048bffd98207d6f35d37390a84c06ca9a16d086d0cea3fd7bc7cb80ec28",
+      "bytes": 2800082
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_brick_02/brown_brick_02_diff_2k.jpg",
+      "file": "SourceArt\\Street\\brown_brick_02\\brown_brick_02_color.jpg",
+      "sha256": "3571224a3600ae2b22d32d091ca002f6074c11206b803caa9f532a3f9d943c3d",
+      "bytes": 1571943
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_brick_02/brown_brick_02_nor_gl_2k.jpg",
+      "file": "SourceArt\\Street\\brown_brick_02\\brown_brick_02_normal.jpg",
+      "sha256": "5c8a91f2b086c67f83b6149977d6e0e0aa3d4a8c3bafd4c6109ec48094528772",
+      "bytes": 1179536
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_brick_02/brown_brick_02_arm_2k.jpg",
+      "file": "SourceArt\\Street\\brown_brick_02\\brown_brick_02_arm.jpg",
+      "sha256": "00ff00aba0c5e179556d0f940e4f4b490f1f9a0efdca6e01d5de1986496d1ca0",
+      "bytes": 704159
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/large_sandstone_blocks/large_sandstone_blocks_diff_2k.jpg",
+      "file": "SourceArt\\Street\\large_sandstone_blocks\\large_sandstone_blocks_color.jpg",
+      "sha256": "0555a72f01754bb90d6ee8f5dffb92557cdf2dc13c4271e813e86114ce95cd87",
+      "bytes": 2700600
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/large_sandstone_blocks/large_sandstone_blocks_nor_gl_2k.jpg",
+      "file": "SourceArt\\Street\\large_sandstone_blocks\\large_sandstone_blocks_normal.jpg",
+      "sha256": "4e07f92c151c202914c33f329a8c1c6123a6158c5c3a23db4df03c2ab309d340",
+      "bytes": 2517711
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/large_sandstone_blocks/large_sandstone_blocks_arm_2k.jpg",
+      "file": "SourceArt\\Street\\large_sandstone_blocks\\large_sandstone_blocks_arm.jpg",
+      "sha256": "a66a309322f96558f58f9eb3162d8c025c4cc950ab643b11253a5c81017ed921",
+      "bytes": 2581346
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco/white_stucco_diff_2k.jpg",
+      "file": "SourceArt\\Street\\white_stucco\\white_stucco_color.jpg",
+      "sha256": "a1cf9063e72d82306c5f3330cfaa56ed75ee365dc6a6eb875cde125395dbe4ea",
+      "bytes": 2326889
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco/white_stucco_nor_gl_2k.jpg",
+      "file": "SourceArt\\Street\\white_stucco\\white_stucco_normal.jpg",
+      "sha256": "d11eae11d09af20a1bd4e1262b1d35ad4259451a19651307a7fa8f6c0cadfc59",
+      "bytes": 4025312
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco/white_stucco_arm_2k.jpg",
+      "file": "SourceArt\\Street\\white_stucco\\white_stucco_arm.jpg",
+      "sha256": "15c6162bd93fc94b1fec078cabe595e44652b1b4d78d5932f8f143e3911b6bb1",
+      "bytes": 1390598
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_diff_2k.jpg",
+      "file": "SourceArt\\Street\\metal_plate_02\\metal_plate_02_color.jpg",
+      "sha256": "2bf77bbcf18c862bf1e1501d1953ce9d511e80df6305b46e2f38b788bd37b581",
+      "bytes": 2604239
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_nor_gl_2k.jpg",
+      "file": "SourceArt\\Street\\metal_plate_02\\metal_plate_02_normal.jpg",
+      "sha256": "1da6ddb0f455d53636754b3b629942e6aec2f77fafaf6a53cee102ec107854c1",
+      "bytes": 565185
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_arm_2k.jpg",
+      "file": "SourceArt\\Street\\metal_plate_02\\metal_plate_02_arm.jpg",
+      "sha256": "7224eb8f7563ba0822fc882dff8d287049929a5cb17299f08004b1a3c3fe9e55",
+      "bytes": 4445975
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mkturkcan/valdrada/2724c7938f20e068748ad1fd66e907d2bc662e3e/src/textures.js",
+      "sha256": "06963a34786279fdb5a74d6b32c3c658de913dee99bbe0d4af0812d7afa66fa4",
+      "file": "ThirdParty/Valdrada/src/textures.js"
+    },
+    {
+      "url": "https://registry.npmjs.org/@napi-rs/canvas/-/canvas-0.1.80.tgz",
+      "integrity": "sha512-DxuT1ClnIPts1kQx8FBmkk4BQDTfI5kIzywAaMjQSXfNnra5UFU9PwurXrl+Je3bJ6BGsp/zmshVVFbCmyI+ww==",
+      "sha256": "bf1027de9878a0dea06420bbd857dc39dfce00d25c3d509f5c44bfeb1aaf393e"
+    },
+    {
+      "url": "https://registry.npmjs.org/@napi-rs/canvas-win32-x64-msvc/-/canvas-win32-x64-msvc-0.1.80.tgz",
+      "integrity": "sha512-Z8jPsM6df5V8B1HrCHB05+bDiCxjE9QA//3YrkKIdVDEwn5RKaqOxCJDRJkl48cJbylcrJbW4HxZbTte8juuPg==",
+      "sha256": "849b75ea57e183ac09a5e5543e815434ebe4fed473458941219c43013ce47240"
+    }
+  ]
+}
